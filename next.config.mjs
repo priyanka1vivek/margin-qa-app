@@ -1,3 +1,3 @@
 /** @type {import('next').NextConfig} */
-const config = { serverExternalPackages: ['mammoth'], devIndicators: false };
+const config = { serverExternalPackages: ['mammoth', '@napi-rs/canvas'], devIndicators: false };
 export default config;

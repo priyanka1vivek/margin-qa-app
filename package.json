@@ -11,6 +11,7 @@
     "check": "node --check lib/chunk.js && node --check lib/ai.js && node --check lib/extract.js"
   },
   "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
     "@supabase/supabase-js": "^2.75.0",
     "mammoth": "^1.9.0",
     "next": "^16.5.0",
